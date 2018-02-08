@@ -10,5 +10,5 @@
 </p>
 <h2>Agenda for week1 (02/14 - 02/21) </h2>
 <p>
-- <To be decided> <br/>
+- To be decided <br/>
 </p>
