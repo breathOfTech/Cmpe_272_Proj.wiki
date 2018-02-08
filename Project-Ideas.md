@@ -1,3 +1,5 @@
 - NPL sentiment analysis as an API (Machine Learning)
 - Fan based off on heat (iOT)
 - Employee Onboarding App (Full stack)
+- Scheduling WebService with Constrain Resolver (OptaPlanner https://www.optaplanner.org/)
+- BlockChain Identity management for IoT devices (BlockChain, Smart Contracts)
